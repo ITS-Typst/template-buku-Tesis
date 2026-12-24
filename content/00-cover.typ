@@ -1,0 +1,72 @@
+// ============================================================
+// AUTO — Halaman sampul luar Tesis (latar warna fakultas), data dari data.yaml
+// Tata letak: area putih + logo → garis biru ITS → celah putih → area warna fakultas
+// (FTEIC = kuning #FFD700, atur di data.yaml: warna-sampul).
+// ============================================================
+
+#import "../template/lib.typ": *
+
+#let its-blue = rgb(0, 103, 172)
+
+// Blok identitas (kode Tesis, judul, mahasiswa, pembimbing, program studi).
+// Dipakai bersama oleh sampul luar dan halaman judul dalam (01-halaman-judul.typ).
+#let isi-sampul(data) = {
+  let inst = data.institusi
+  set text(font: "Trebuchet MS", size: 12pt, weight: "bold")
+  set par(first-line-indent: 0pt, justify: false, leading: 0.45em, spacing: 0.45em)
+
+  block(width: 15cm)[
+    // Kode Tesis
+    Tesis-Sidang Akhir - #data.kode-mk
+    #v(0.45cm)
+
+    // Judul — Capitalize Each Word sesuai EYD
+    // Tinggi tetap agar blok di bawahnya tidak bergeser oleh panjang judul (maks. ±6 baris)
+    #block(height: 4.7cm, text(size: 18pt)[#data.judul.id])
+
+    // Mahasiswa
+    #upper(data.mahasiswa.nama) \
+    #data.mahasiswa.nrp
+    #v(1.3cm)
+
+    // Dosen pembimbing (1 atau 2 orang)
+    DOSEN PEMBIMBING \
+    #for (i, p) in (data.pembimbing, ..data.pembimbing-2).enumerate() {
+      if i > 0 [ \ ]
+      [#p.nama \ #p.nip]
+    }
+    #v(1.3cm)
+
+    // Program, bidang keahlian, dan institusi
+    PROGRAM MAGISTER \
+    BIDANG KEAHLIAN #upper(inst.bidang-keahlian) \
+    PROGRAM STUDI #upper(inst.prodi) \
+    #upper(inst.departemen) \
+    #upper(inst.fakultas) \
+    #upper(inst.nama) \
+    #upper(inst.kota) \
+    #data.tahun
+  ]
+}
+
+#let halaman-cover(data) = {
+  set page(
+    paper: "a4",
+    margin: 0cm,
+    fill: white,
+    header: none,
+    footer: none,
+    numbering: none,
+    background: {
+      // Garis biru ITS
+      place(top, dy: 5.58cm, rect(width: 100%, height: 0.8cm, fill: its-blue))
+      // Area warna fakultas (celah putih 0,26 cm di atasnya)
+      place(top, dy: 6.64cm, rect(width: 100%, height: 100% - 6.64cm, fill: rgb(data.warna-sampul)))
+    },
+  )
+
+  // Lambang ITS di area putih
+  place(top + left, dx: 3cm, dy: 1.5cm, image("../assets/brand/Lambang-ITS.png", width: 3.5cm))
+
+  place(top + left, dx: 3.2cm, dy: 11.1cm, isi-sampul(data))
+}

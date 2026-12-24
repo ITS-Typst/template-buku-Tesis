@@ -1,0 +1,72 @@
+# ============================================================
+# Semua metadata Tesis (Program Magister ITS)
+# Edit file ini saja untuk menyesuaikan template
+# ============================================================
+
+# Kode mata kuliah Tesis (tampil di sampul & halaman judul: "Tesis-Sidang Akhir - <kode>")
+kode-mk: "EF235401"
+
+# Judul maksimal 20 kata, ditulis Capitalize Each Word sesuai EYD.
+judul:
+  id: "Pengembangan Antarmuka dan Pengalaman Pengguna dalam Persiapan Karir Digital melalui Aplikasi “Aicareer” dengan Pendekatan Design Thinking"
+  en: "Development of Interface and User Experience in Digital Career Preparation through the \"Aicareer\" Application Using the Design Thinking Approach"
+
+mahasiswa:
+  nama: "Nama Lengkap Anda"
+  nrp: "6025XXXXXX"
+
+# Dosen Pembimbing 1
+pembimbing:
+  nama: "Prof. Dosen Pembimbing Satu, S.Kom., M.Sc., Ph.D."
+  nip: "19XXXXXX XXXXXX X XXX"
+
+# Dosen Pembimbing 2 — boleh array kosong `[]` jika hanya ada satu pembimbing
+pembimbing-2:
+  - nama: "Dr. Dosen Pembimbing Dua, S.T., M.Eng."
+    nip: "19XXXXXX XXXXXX X XXX"
+
+# Dosen Penguji — tambah/hapus entri sesuai jumlah penguji (label = teks di lembar pengesahan)
+penguji:
+  - nama: "<Nama dan gelar penguji 1>"
+    nip: "19XXXXXX XXXXXX X XXX"
+    label: "Penguji 1"
+  - nama: "<Nama dan gelar penguji 2>"
+    nip: "19XXXXXX XXXXXX X XXX"
+    label: "Penguji 2"
+  - nama: "<Nama dan gelar penguji 3>"
+    nip: "19XXXXXX XXXXXX X XXX"
+    label: "Penguji 3"
+
+# Kepala Departemen (tanda tangan terakhir di lembar pengesahan)
+kepala-departemen:
+  nama: "Prof. Ir. Ary Mazharuddin Shiddiqi, S.Kom., M.Comp.Sc., Ph.D."
+  nip: "19810620 200501 1 003"
+
+institusi:
+  # Bidang keahlian diisi sesuai RMK (Rumpun Mata Kuliah)
+  bidang-keahlian: "Manajemen Cerdas Informasi"
+  prodi: "S2 Teknik Informatika"
+  departemen: "Departemen Teknik Informatika"
+  fakultas: "Fakultas Teknologi Elektro dan Informatika Cerdas"
+  nama: "Institut Teknologi Sepuluh Nopember"
+  kota: "Surabaya"
+
+# Gelar yang diperoleh (tampil di lembar pengesahan & kata pengantar)
+gelar: "Magister Komputer (M.Kom.)"
+
+# Warna latar sampul luar sesuai fakultas:
+#   FSAD #0F8140 | FTIRS #B31E23 | FTEIC #FFD700 | FTSPK #231F20 | FTK #26AEE4 | FDKBD #4B0082
+warna-sampul: "#FFD700"
+
+# Lembar pengesahan
+tanggal-ujian: "dd Bulan yyyy"
+periode-wisuda: "Bulan yyyy"
+
+# Tanggal pernyataan orisinalitas & tahun sampul
+tahun: "2026"
+bulan: "Juli"
+tanggal: "22"
+
+# Sertakan Pernyataan Kode Etik Penggunaan AI Generatif? (true / false)
+# Tidak termasuk dalam standar halaman depan Tesis; aktifkan hanya jika diwajibkan.
+pernyataan-ai: false
