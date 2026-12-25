@@ -29,12 +29,10 @@
     #data.mahasiswa.nrp
     #v(1.3cm)
 
-    // Dosen pembimbing (1 atau 2 orang)
+    // Dosen pembimbing (1 atau 2 orang) — hanya nama, tanpa NIP
+    // (NIP hanya ditulis di Lembar Pengesahan, sesuai contoh pedoman Lampiran 6B/6C).
     DOSEN PEMBIMBING \
-    #for (i, p) in (data.pembimbing, ..data.pembimbing-2).enumerate() {
-      if i > 0 { v(0.3cm) }
-      [#p.nama \ #p.nip]
-    }
+    #(data.pembimbing, ..data.pembimbing-2).map(p => p.nama).join([ \ ])
     #v(1.3cm)
 
     // Program, bidang keahlian, dan institusi
