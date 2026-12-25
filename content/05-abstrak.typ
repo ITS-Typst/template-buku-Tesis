@@ -58,7 +58,7 @@
   ), col-widths: (if lang == "id" { 2.8cm } else { 5cm }, 0.5cm, 1fr), row-gutter: 6pt)
 
   v(1cm)
-  align(center, text(weight: "bold")[#judul-hal])
+  align(center, text(size: 14pt, weight: "bold")[#judul-hal])
   v(0.3cm)
 
   set par(first-line-indent: (amount: 1.5cm, all: true))

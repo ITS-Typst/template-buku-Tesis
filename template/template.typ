@@ -1,7 +1,7 @@
 // ============================================================
 // AUTO — Page setup, tipografi, dan show rules heading. Jangan diubah.
 // Standar Tesis Program Magister ITS:
-//   A4 · Times New Roman 12pt · spasi 1,5 · indentasi paragraf 1 cm
+//   A4 · Times New Roman 12pt · spasi 1,5 · indentasi paragraf 1,5 cm (1 tab)
 //   Margin bolak-balik: atas 3,5 · bawah 3 · dalam 4 · luar 3 (cm)
 //   Nomor halaman di tengah bawah · bab baru di halaman ganjil
 // ============================================================
@@ -41,7 +41,7 @@
     justify: true,
     leading: 0.85em,
     spacing: 0.85em,
-    first-line-indent: (amount: 1cm, all: true),
+    first-line-indent: (amount: 1.5cm, all: true),
     linebreaks: "optimized",
   )
   // Elemen berikut bukan paragraf isi → tanpa indentasi

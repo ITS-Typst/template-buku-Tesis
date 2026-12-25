@@ -12,17 +12,17 @@
 // Dipakai bersama oleh sampul luar dan halaman judul dalam (01-halaman-judul.typ).
 #let isi-sampul(data) = {
   let inst = data.institusi
-  set text(font: "Trebuchet MS", size: 12pt, weight: "bold")
+  set text(font: "Trebuchet MS", size: 12pt)
   set par(first-line-indent: 0pt, justify: false, leading: 0.45em, spacing: 0.45em)
 
   block(width: 15cm)[
-    // Kode Tesis
-    Tesis-Sidang Akhir - #data.kode-mk
+    // Kode Tesis — bold sesuai pedoman (hanya baris ini & judul yang bold)
+    #text(weight: "bold")[Tesis-Sidang Akhir - #data.kode-mk]
     #v(0.45cm)
 
     // Judul — Capitalize Each Word sesuai EYD
     // Tinggi tetap agar blok di bawahnya tidak bergeser oleh panjang judul (maks. ±6 baris)
-    #block(height: 4.7cm, text(size: 18pt)[#data.judul.id])
+    #block(height: 4.7cm, text(size: 18pt, weight: "bold")[#data.judul.id])
 
     // Mahasiswa
     #upper(data.mahasiswa.nama) \
