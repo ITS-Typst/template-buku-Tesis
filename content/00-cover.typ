@@ -32,7 +32,7 @@
     // Dosen pembimbing (1 atau 2 orang)
     DOSEN PEMBIMBING \
     #for (i, p) in (data.pembimbing, ..data.pembimbing-2).enumerate() {
-      if i > 0 [ \ ]
+      if i > 0 { v(0.3cm) }
       [#p.nama \ #p.nip]
     }
     #v(1.3cm)
@@ -66,7 +66,7 @@
   )
 
   // Lambang ITS di area putih
-  place(top + left, dx: 3cm, dy: 1.5cm, image("../assets/brand/Lambang-ITS.png", width: 3.5cm))
+  place(top + left, dx: 3cm, dy: 1.5cm, image("../assets/brand/Lambang-ITS-1.png", width: 3.5cm))
 
   place(top + left, dx: 3.2cm, dy: 11.1cm, isi-sampul(data))
 }

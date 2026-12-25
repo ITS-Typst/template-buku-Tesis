@@ -23,7 +23,7 @@
   headz(hidden: true)[HALAMAN JUDUL]
 
   // Lambang ITS + garis biru horizontal
-  place(top + left, dx: 3cm, dy: 3.5cm, image("../assets/brand/Lambang-ITS-2.png", width: 3.5cm))
+  place(top + left, dx: 3cm, dy: 3.5cm, image("../assets/brand/Lambang-ITS-1.png", width: 3.5cm))
   place(top, dy: 7.58cm, rect(width: 100%, height: 0.8cm, fill: its-blue))
 
   place(top + left, dx: 3.2cm, dy: 10.95cm, isi-sampul(data))
