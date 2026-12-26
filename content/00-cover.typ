@@ -56,15 +56,15 @@
     footer: none,
     numbering: none,
     background: {
-      // Garis biru ITS
-      place(top, dy: 5.58cm, rect(width: 100%, height: 0.8cm, fill: its-blue))
+      // Garis biru ITS — 2cm (atas ke logo) + 3,5cm (tinggi logo) + 1,5cm (celah) = 7cm
+      place(top, dy: 7cm, rect(width: 100%, height: 0.8cm, fill: its-blue))
       // Area warna fakultas (celah putih 0,26 cm di atasnya)
-      place(top, dy: 6.64cm, rect(width: 100%, height: 100% - 6.64cm, fill: rgb(data.warna-sampul)))
+      place(top, dy: 8.06cm, rect(width: 100%, height: 100% - 8.06cm, fill: rgb(data.warna-sampul)))
     },
   )
 
-  // Lambang ITS di area putih
-  place(top + left, dx: 3cm, dy: 1.5cm, image("../assets/brand/Lambang-ITS-1.png", width: 3.5cm))
+  // Lambang ITS di area putih — 20 mm dari atas, 40 mm dari kiri, tinggi 35 mm (Lampiran 6A/6C)
+  place(top + left, dx: 4cm, dy: 2cm, image("../assets/brand/Lambang-ITS-1.png", width: 3.5cm))
 
-  place(top + left, dx: 3.2cm, dy: 11.1cm, isi-sampul(data))
+  place(top + left, dx: 4cm, dy: 11.1cm, isi-sampul(data))
 }

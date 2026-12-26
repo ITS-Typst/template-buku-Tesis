@@ -11,7 +11,7 @@
 #import "content/04-pernyataan-ai.typ": pernyataan-ai
 #import "content/05-abstrak.typ": halaman-abstrak
 #import "content/06-kata-pengantar.typ": kata-pengantar
-#import "content/16-biodata-penulis.typ": biodata-penulis
+#import "content/17-biodata-penulis.typ": biodata-penulis
 
 // Load metadata dari data.yaml
 #let data = yaml("data.yaml")
@@ -35,15 +35,19 @@
 #halaman-cover(data)
 
 // ============================================================
-// FRONT MATTER — penomoran romawi, mulai i dari Halaman Judul
+// FRONT MATTER — penomoran romawi, mulai i dari Lembar Pengesahan
+// (Pedoman Tesis DirAkad, hlm. 4 poin 9 & hlm. 12 poin 2a: halaman judul
+// tidak diberi nomor halaman; penomoran romawi dimulai dari lembar pengesahan)
 // ============================================================
-#set page(numbering: "i")
+#set page(numbering: none)
 
-// Halaman Judul (i; counter halaman direset di dalam halaman-judul) + halaman kosong (ii)
+// Halaman Judul (tanpa nomor halaman) + halaman kosong (tanpa nomor halaman)
 #halaman-judul(data)
 #halaman-kosong(lang: "id")
 
-// Lembar Pengesahan
+// Lembar Pengesahan — mulai penomoran romawi di sini (i)
+#set page(numbering: "i")
+#counter(page).update(1)
 #lembar-pengesahan(data)
 
 // Pernyataan Orisinalitas
@@ -62,23 +66,25 @@
 // Daftar Isi
 #include "content/07-daftar-isi.typ"
 
+// Daftar Gambar (Pedoman Tesis DirAkad, hlm. 31: gambar sebelum tabel)
+#include "content/08-daftar-gambar.typ"
+
 // Daftar Tabel
 #include "content/09-daftar-tabel.typ"
 
-// Daftar Gambar
-#include "content/08-daftar-gambar.typ"
-
-// Daftar Simbol (opsional)
-#include "content/13-daftar-simbol.typ"
-
-// Daftar Singkatan (opsional)
-#include "content/12-daftar-singkatan.typ"
-
-// Daftar Algoritma (kode semu)
-#include "content/10-daftar-kode-semu.typ"
+// Daftar Algoritma (dibangun dari figure #kode-semu(), lihat template/algoritma.typ)
+// Alternatif: content/11-daftar-kode-semu.typ (isi sama, judul halaman "DAFTAR KODE
+// SEMU") — ganti include di bawah ini bila institusi/pembimbing memakai istilah itu.
+#include "content/10-daftar-algoritma.typ"
 
 // Daftar Kode Program (kode sumber)
-#include "content/11-daftar-kode-sumber.typ"
+#include "content/12-daftar-kode-sumber.typ"
+
+// Daftar Singkatan (opsional)
+#include "content/13-daftar-singkatan.typ"
+
+// Daftar Simbol / Notasi (opsional — "Daftar notasi/simbol" pada pedoman)
+#include "content/14-daftar-simbol.typ"
 
 // ============================================================
 // MAIN MATTER — penomoran arab
@@ -102,10 +108,10 @@
 // #include "content/chapters/06-bab6.typ"
 
 // Daftar Pustaka
-#include "content/14-daftar-pustaka.typ"
+#include "content/15-daftar-pustaka.typ"
 
 // Lampiran
-#include "content/15-lampiran.typ"
+#include "content/16-lampiran.typ"
 
 // Biografi Penulis — bagian terakhir, diikuti halaman kosong penutup (tanpa trailing break)
 #biodata-penulis(data)

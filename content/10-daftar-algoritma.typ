@@ -1,5 +1,9 @@
 // ============================================================
 // AUTO — Daftar algoritma, dibangun otomatis dari #kode-semu()
+// Alternatif penamaan dari content/11-daftar-kode-semu.typ (isi & sumber
+// sama persis, cuma judul halaman beda). Pakai yang mana saja sesuai
+// istilah yang diminta pembimbing/institusi — ganti include-nya di
+// main.typ, jangan sertakan keduanya sekaligus (figure sumbernya sama).
 // ============================================================
 
 #import "../template/lib.typ": headz

@@ -153,10 +153,10 @@ Warna sampul per fakultas: FSAD `#0F8140` · FTIRS `#B31E23` · FTEIC `#FFD700` 
 | Abstrak (ID + EN) | `content/05-abstrak.typ` |
 | Kata Pengantar | `content/06-kata-pengantar.typ` |
 | Bab 1–5 | `content/chapters/01-bab1.typ` s.d. `05-bab5.typ` |
-| Daftar Simbol / Singkatan | `content/13-daftar-simbol.typ`, `content/12-daftar-singkatan.typ` |
+| Daftar Simbol / Singkatan | `content/14-daftar-simbol.typ`, `content/13-daftar-singkatan.typ` |
 | Daftar Pustaka | `daftar-pustaka.bib` |
-| Lampiran | `content/15-lampiran.typ` |
-| Biografi Penulis | `content/16-biodata-penulis.typ` |
+| Lampiran | `content/16-lampiran.typ` |
+| Biografi Penulis | `content/17-biodata-penulis.typ` |
 | Gambar | `assets/figures/` |
 
 Lembar pengesahan: tanda tangan, NIP, dan nama penguji diisi dari `data.yaml`. Pada lembar pernyataan, ruang kosong di atas nama mahasiswa disediakan untuk tanda tangan bermaterai.
